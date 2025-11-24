@@ -1,0 +1,14 @@
+{
+    "meta.llama3-8b-instruct-v1:0": {
+        "input": 0.00265,
+        "output": 0.0035
+    },
+    "meta.llama3-70b-instruct-v1:0": {
+        "input": 0.0003,
+        "output": 0.0006
+    },
+    "anthropic.claude-3-haiku": {
+        "input":  0.00025,
+        "output": 0.00125
+    }
+}
